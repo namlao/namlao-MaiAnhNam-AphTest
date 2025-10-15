@@ -1,0 +1,13 @@
+/.metadata/
+/.mvn/
+/.setting/
+/.git/
+
+/.project
+
+**/.mvn/
+**/target/
+**/.settings/
+**/.classpath
+**/.project
+**/.metadata
